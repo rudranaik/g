@@ -1,0 +1,1072 @@
+===== SOURCE: Gifta_Vodafone_2.pdf =====
+
+Gifta Vodafone 
+Summary
+Role Overview
+The interview was for a position in Vodafone Group's cybersecurity division, 
+specifically in the "Secure by Design" pillar focused on in-life application 
+assessment. The team handles three main areas:
+In-life reassessments of existing products and services
+Risk follow-ups from initial security designs
+Program support (e.g., Active Directory Domain Consolidation Program)
+The role focuses on validating controls, participating in designs, and ensuring 
+security measures are effective - not direct implementation of security controls.
+Candidate Background
+10 years of total experience with 5 years in Information Security
+Master's degree in Cybersecurity from Paris
+Experience with SOC 2 Type 2 attestation and ISO 27001 compliance 
+frameworks
+Recently passed CISSP certification
+Previous employment at KPMG, HP, and Siemens
+Experience primarily in governance, risk, and compliance
+Technical Discussion
+Review of an AWS network diagram with questions about security controls
+Discussion about risk management methodologies and impact assessment
+Questions about web application firewalls and their applicability to APIs
+Conversation about privileged access monitoring and key management
+Gif t a V odaf one
+1
+Strengths and Areas for Growth
+Strong communication skills, particularly explaining technical concepts to non-
+technical stakeholders
+Good foundation in risk management principles
+Gaps identified in cloud security understanding and technical implementation 
+experience
+Honest about knowledge limitations, showing potential for growth
+Interviewer suggested starting in areas like AI security rather than cloud 
+security
+Organizational Insights
+Vodafone's long-term goals focus on customers and providing secure 
+products/services
+The cybersecurity team's primary objectives are to:
+Create secure environments for customers
+Reduce and manage risks for Vodafone and its customers
+The team handles multi-market, multi-customer environments with high 
+business impact
+Next Steps
+The recruitment team will provide feedback within one week
+The role would likely be at a junior level if offered
+Extensive training opportunities are available within Vodafone
+Notes
+Transcript
+Testing, testing. Perfecto, tres perfecto.
+Is it working? Testing, testing. One, two, three.
+Gif t a V odaf one
+2
+Perfecto, tré perfecto.
+Hello. Hi. Hello. Hi. I'm good. How are you? I'm good as well. Thank you for asking. 
+How do I pronounce your name? Is it Abuzar? Yeah, it's Abuzar. Yeah, quite good. 
+For the first time, you already pronounced it quite good.
+So it's GIFTA right? Yes.
+But normally he is a little bit late. Good.
+Should we wait for him? Yeah, give me a second. I will ping him and let you know. I 
+will ask him if he will join or if he will be late.
+No, let's start. Okay, you will join and then I'll do it. Don't worry. All right. So ISU, 
+correct me please, you have already received from Sarah or from Chetan an 
+overview about our team and what we are doing. Yes. Or should I repeat that? 
+Yeah, it would be great if you could repeat that.
+Okay, let me start with that and afterwards I would like to give you that the 
+opportunity that you provide your view. on what work have you done, and why you 
+think you're matching good for that role. And then after that, I will start with some 
+technical questions and some soft skills questions, if that's okay. And in the end, 
+for sure, you have an opportunity to provide your own.
+All right, so we are part of Vodafone group. So Vodafone is, as you know, is an 
+enterprise organization. So we have local markets. So each individual market has 
+a local market. And we have on top of that a group entity. The group entity mainly 
+is providing products and services for nearly all of them. Yeah, so everything what 
+is...
+created or consumed by more than one market, it's built up in a Vodafone group. 
+That's the whole idea. So everything which can be reused or everything which 
+can be collaborated across markets, then we are in the group organization. So we 
+are part of the Vodafone group organization.
+And as part of the Google Group organization, we are in cyber security and within 
+cyber security, especially in the strategy, architecture, and secure by design. So, 
+we are part of the Secure by Design pillar. That means we have colleagues which 
+are doing
+It was designed for any new product development, everything which is quite new. 
+And we are part of the in-live application assessment team, which is once live, it's 
+Gif t a V odaf one
+3
+coming to us. That's the whole idea. Our activities are mainly assessments, so we 
+are looking from an end-to-end perspective on these products and services.
+We have three main areas we are scoping. First are in-life reassessments, so 
+every change happening on that one, or solution is live since a couple of years, 
+never been reviewed, so an in-life assessment required for these products. The 
+second pillar is we do risk follow-ups, mainly looking once our Secure by Design 
+colleagues finishing their work, they're handing over their risk registers to us, and 
+in the majority of the cases, not all risks are closed.
+We are checking, based on that, agreed timelines. Have they closed it? Have they 
+not closed it? Do a validation and effectiveness validation around the closure. And 
+once really closed, already finalizing it and issuing or let's say confirming them 
+back that this is done.
+The third pillar are the programs that we are doing. Mainly there are some 
+initiatives across the organization. So we have at the moment two main products, 
+two main programs. One is for example the Active Directory Domain Consolidation 
+Program we are part of.
+That means all Active Directories within Vulaphone get reassessed. And this is an 
+activity that we are doing and we are supporting management as well as the 
+Office IT team which is mainly responsible for that program. All the remediation 
+work, as well as decommissioning work. So we ensure rather service get 
+decommissioned, transfer happening, we do a validation of it, or.
+Or the recommended mitigations are implemented and are effective. This is, let's 
+say, overall the three areas we are mainly doing. Thank you so much for the 
+detailed explanation. Yeah, you're welcome. Any questions to that, or is that clear? 
+It's very clear. Okay, good. And, up to you now.
+I have an overall experience of 10 years. However, in Information Security, I have 
+only 5 years of experience with a Master's in Cyber Security. Recently, I pursued 
+my Master's in Cyber Security in Paris. Let me explain about my Information 
+Security experience in companies.
+I worked in KPMG, HP, Siemens. Mainly working on SOC 2, Type 2 specialization, 
+SOC 2, Type 2 attestation. which is compliance framework, also ISO 27001, but 
+mostly on SWAP 2.2. So that the SOC 2 type 2 attestation can happen. the 
+process and the data which flows behind the process like encryption process. I 
+Gif t a V odaf one
+4
+know as an auditor what to check and I understand the thing but I wanted to see 
+how it looks and how it feels so I pursued my master's in cyber security where I 
+got to understand about Wireshark where I can see network traffic and many 
+different things web application security, pen testing.
+So I finished my master's and then did my internship again supporting ISO 27001 
+and now I'm looking for I believe with my experience in cyber security and GRC, I 
+would be able to contribute value to Vodafone for this particular role. Okay, and 
+why now the shift? Because I would assume, let's say from a SOC perspective and 
+from an ISO perspective, you have a very high level view across multiple 
+applications. Not only one, I would assume, right? Why that shift?
+I'm looking for an application of service perspective into this. Yeah, you mean to 
+ask why I'm into cybersec now and not into governance? No, no, no. You are... all 
+the time in CyberSec, even if you have done audits. And SOC2 is a framework 
+we're using, and we are, most of the time, reluctant on when it's coming to 
+vendors. So I'm not saying that one, but I would say SOC is very much high level, 
+looking from an organization perspective.
+And what we do is product specific and product validation. So just asking why the 
+shift. Normally it's the opposite round. People starting with small big pieces and 
+then say okay I would like to have the overall view. Okay. I really am interested in 
+understanding the technical part, technical controls.
+like I want to get into application testing, I want to interact with pen testing team, 
+understand how it is done, how is the network security, I want to be part of it 
+instead of being an auditor who audits the network security for the particular 
+process.
+So, I would like to see, I would like to ensure or check or be part of the team of 
+configuring firewalls or look at the... Creating process and policies for that 
+particular hardcore technical controls. Okay, but we as a team do not have so 
+much hands-on experience to be honest with you. So, we are definitely working 
+with the teams which implementing the controls and we are participating with the 
+programs, projects.
+For example... I can give you one example. At the moment, there is a debate 
+around pump control, privileged access monitoring. And we are participating, we 
+are discussing which roles should be integrated into pump, which pump should be 
+used, how should we be using it.
+Gif t a V odaf one
+5
+But we are not the persons which really do the implementation or go into the 
+pump. It's other operation teams which are doing that one. So if your expectation 
+is that... If it's about, we are validating, or this is another activity, for example, that 
+we are, what we are doing, we are validating encryption methods and models, 
+how to do that.
+data at rest encryption, but and we are designing how the key ceremony should 
+be happening, but we are not the persons which will be using or implementing the 
+HSF or whatever, right? Just to give you the reflection, yeah? So we are more the 
+persons which which looking for the controls and not only from a requirement
+How is it implemented? Is it effective how it is implemented? And does it cover 
+really everything what it should be covering? Yeah. We are not really the persons 
+which go and configure something on a watch or whatever, yeah. I get it. It's more 
+about you're helping with designing?
+Exactly. We are mainly participating and we are part of the design. That's why we 
+are part of the secure by design pillar. So we get entrusted with design work, 
+reviews of designs, checking all these implementations, ensuring they're using the 
+right thing.
+Ensuring that they have the right network model, for example, if it's external, and 
+reducing in that way risks, because that's the main goal of our team. Risk 
+reduction is on the top of everything. At least everything what we have in cyber is 
+risk reduction, regardless.
+Thank you for clarifying that. Yes, I understand totally and yes so I would like to be 
+a part of that part of the design team to as you said validate the controls and see 
+how it is done. Rather than only working on compliance or audit I would also like to 
+work on this side as well.
+I see your shifts, at least from a CB perspective, it looks like this, are quite short all 
+the time. Why these short moves? At least I see... More than one year or a lot of 
+switches that you have done. Yeah, we are the year. So it's not very long. Why is 
+that? Yeah. Before that, if you see an Amazon, I worked for like four years. So I 
+would like to highlight that as well. So, okay. So later after that, I worked in KPMG 
+and I was, I got married at that time and I had to move city.
+I moved to another state in India. Bangalore. If you see the shift is from Chennai to 
+Bangalore. From KPMG to Micro Focus. Yeah, to micro-focus. But even micro-
+Gif t a V odaf one
+6
+focus, you have stayed, what is it, not really long, October 19 to July 20. Yes, so 
+again, I had health issues and I had to shift. My husband's work got relocated 
+once to Ahmedabad, so we had to go there. So because of lots of
+Transfers and some personal issues I had to move, but when I was in Siemens, I 
+did want to continue with it. It was a wonderful place to work and I loved the work. 
+But I had already applied to my masters in Paris and I got the visa for that. And I 
+couldn't deny that opportunity because it was something I felt a calling for.
+And then your masters finished, that's why you finished also the work in Madrid. 
+So, it is an internship. In fact, the internship is part of the curriculum. My course is 
+like one and a half years including the internship. So that's not separate. Now you 
+are settled? Or are there other plans to change? Of course I'm settled. I'm looking 
+for something long term at the moment. I do want to be in a company and invest in 
+it. And I want the company to invest in me as well.
+To be quite honest, we are looking for people for long term. It's quite a heavy 
+onboarding process and we are investing in this. That's why we are definitely 
+looking for something to reinvest in and work in for us. Once you get settled, quite 
+frank, in six months it's quite hard to understand Vodafone.
+I would say that you can trust me to stay there for a long time. Also, I wanted to 
+mention this. I think I didn't mention this. I recently pursued my CSIP certification 
+and I passed the exam a week ago. So, if you know about CSIP, it covers on a 
+holistic basis of business responsibility. Yes, CISSP. How was it? You liked it?
+I liked the journey. Was it useful? You loved the journey, really. You are the first 
+one who is saying, I loved the journey of CISSP. Yes, because it helped me to 
+believe in myself. I think that's very important. I see CISSP as a challenging one 
+because you need to understand the questions and you need to know the 
+answers.
+Does it really help you to learn more security? The course is yes, the exam not 
+really. The exam is awesome. Bye. I don't know why, I think it helped me change 
+my mindset. It did help me change my mindset. Okay, in which way? What was the 
+biggest change in the mindset you have seen? Okay, the biggest change would be 
+like the most expensive or the best solution. Security solution is not always the 
+right solution.
+Gif t a V odaf one
+7
+You always have to customize it or understand based on the business contact, 
+you have to suggest a solution. That's correct. And another thing is most 
+important. Always senior management needs to be involved. I think that's the 
+major take-in for all the topics.
+I know that this is something they are always claiming, but the reality doesn't look 
+like this. If you want to evolve all the times in your medical... Management do not 
+really have time for anything else and they will kill you if you all the time... Of 
+course, not for all the decisions. But it helps you to think as a consultant and not 
+as an implementer. Like an implementer, you always try to fix it.
+But as a consultant, you detach from the company and try to think about the 
+business first and then security acts as an enabler and not as a blocker. So all 
+these kinds of things you learn in this journey. It looks like you are against sea 
+soup. I understand, yeah. But it's a good one, yeah. It's definitely more 
+challenging than CI7, yeah. Definitely more challenging and has a better value. 
+Yeah, I agree. From that perspective, I agree.
+Hi Kifta, my name is Diggy. I am manager for this team in voice. Sorry for joining 
+late and I was just enjoying all the conversation you were having. Just on the 
+previous point where I was asked about the longevity point, you mentioned that 
+you would also like to continue for longer term, right?
+So how do you see your career here onwards? So far we have seen that it's like a 
+smaller stint in a different direction. It has been edited to include proper 
+punctuation.
+As a security professional, I would like to learn the business and how I can help 
+enable the business with security. And I think here it would be my very first, not 
+very first, but still a new experience with design. And going forward, I'm not 
+thinking about roles, but I think I would be able to contribute as well as learn more 
+things.
+And I want to get a holistic approach on everything. Not just compliance 
+framework, but also cyber security, threat modeling, network security. On all 
+prospects, I would like to become an expert in everything. If we just keep the GRC 
+part aside and as you have originally gone through CRSSP, which is your most 
+favorite area or domain maybe from as you just mentioned about network 
+security, cloud security, application security, any of the area which you would like 
+to be more interested in?
+Gif t a V odaf one
+8
+I could not specify. Okay, may I understand why you are asking this question, just 
+to know? I'm just trying to understand your career inclination as you go forward. 
+Oh, like that. Okay. I had a liking for all the chapters, but eight domains. I liked 
+software development security very much because it was fascinating.
+With cybersecurity, I got to learn pen testing. I was able to imagine or I know 
+whatever is there in theory I have done that so. So each and every chapter I had a 
+liking for example network security. I have not worked on that but with network 
+security I got to understand as well as simulate online on how firewall IPS ideas 
+works.
+Why do we use bstn and all that. So every chapter had a I had an inclination to 
+every chapter and that's why I enjoyed the journey. It was not like a task for me 
+but I just enjoyed I learnt risk management in a different way while implementing 
+software type 2, but here the risk management was completely different, in a 
+different manner, like qualitative approach, quantitative approach.
+Okay. Let me show you. So I've seen, you mentioned Azure AWS. At least you had 
+touch points around that one. Let me show you a design.
+And here, let me know when you can see it. Okay. Um, high level. You don't need 
+to understand each component. You don't need to understand what the service in 
+detail is doing.
+What questions would you raise to the application owner when you see such a 
+design? What would you like to understand more?
+This is something new. Please give me some time to look at it. Yeah, sure.
+So, you said this is for the customer, is it? May I know what this is supposed to be 
+for? Could you explain that again, please? Okay, I can give you a short 
+understanding. This is a voice gateway, basically providing voice recognition and 
+voice commands back to...
+It's really a client-based service. It's using the Google ASR service. But as I said, 
+that's not really... The point, so the use case is client coming, you use the 
+microphone, microphone say please change channel, it goes into this system, 
+system's validating this, and then say okay change channel, it's command X, Y, Z, 
+give that information back to the device, device is changing channel, as an 
+example.
+Gif t a V odaf one
+9
+So it's a voice recognition system to give commands back in an algorithm form 
+towards the client. But, as I said, it's not important that you understand that 
+service itself in detail. What I want you to understand is how much or to which 
+extent have you understanding around design. So, for me, it's more important if 
+you see such design, would you recognize, what would you ask from a security 
+perspective?
+Are you missing any controls? Would you see something...
+Have you seen such designs, first of all, before? This is a typical AWS design, for 
+example. This is a typical three-tire AWS design. If you haven't seen something 
+like this, maybe let's go with a more simpler one. Have you seen such designs? I 
+have seen designs on paper. I have not worked on it, but I can try to answer based 
+on the knowledge I have on this.
+Look, this is a communication from one backend to another backend. Okay. And 
+the question is... What would be typical controls you would like to see between 
+these two different components? What would be typical things you would like to 
+check when you see such design?
+There is a VLAN, VDF backend. What is a VDF backend? It's Vodafone backend 
+and that's a cell-next infrastructure. These are two backend infrastructures 
+basically. And there is a communication between them.
+If you don't mind, Abhuzar, what you can do is, like Abhuzar mentioned, even if it 
+isn't specific to this particular diagram, but then in general, what do you typically 
+check if you are given any network diagram? Maybe you can start from there and 
+then also go.
+So, yeah, just whatever your thought process and learning has been till date, 
+right? So, in a typical network diagram, what would you check? You can start from 
+there also. Okay, so I would see how the firewall is set up or the internal, how is 
+the guest network set up, how is the...
+Okay, so the DMZ which I mentioned, I could see that here and the cellness 
+infrastructure is like, it's not Odafone, is it? Is it some other company? So I can see 
+that they have protected their internal network using DNZ and there's a firewall as 
+well.
+There is a private IP 10.0 and then they have an external firewall, Palo Alto. Public 
+IP goes to internet. There is a side-to-side VPN connection, which is like side-to-
+Gif t a V odaf one
+10
+side is tunnel, tunnel connection, which is... It is encrypted and encapsulated. We 
+cannot look at the traffic. There are no hops and we cannot see the traffic. It is 
+going to be open only at the end points.
+And, um...
+Is it like a voice, oh no it's not voice. Okay I would see this as I said I would check 
+for IPS, IDS and the DMZ zones and what kind of rules are we mentioning in 
+firewall which I cannot see here. We need to close the Insecure ports and services 
+and protocols. I can see your cellular networks are connected to VLAN which is 
+basically you are segmenting it. Segmenting is good for loading as well as for 
+security like balancing loads.
+Then it's going to VPN termination which is at Vodafone. There is VDF network 
+and again it's getting segmented and it's going to another two systems, two 
+servers. There are three zones, one is nagra zone, customer one, customer two, 
+you are segregating it. Then control network over phone.
+The video is PRM, PRM as in, could you explain what is PRM? Don't go in that 
+detail around PRM himself. That would be a longer topic. But I think you gave me 
+already an overview, that's fine. As I said, I need this just high level. There is no 
+expectations, you already understand all the logic about that.
+Okay. Thank you, Saira, for explaining.
+Have you managed risks, Gifta? Have you been able to create risk registers in the 
+past?
+As part of ISO engagement, I have created a risk register. I have added risk based 
+on the... Existing risk and existing risk available in the company like in Verimatrix 
+for example, there was a risk of access management and customer data is being 
+stored insecurely, so for that I identified risk and added risk in the risk register. So 
+for this, I had to prepare a case where I had to, for the access management, I had 
+to speak with multiple stakeholders to understand why the access management is 
+put in this way.
+Privileged access management was given to the third party. And so there was a 
+small incident, so I had to converse with multiple stakeholders to understand the 
+risk involved in them having this privileged access management. So try to close it, 
+but we couldn't close it. But the point here is like, we speak to the stakeholders, 
+Gif t a V odaf one
+11
+process owners, because they know the risk better for their team. Ask them 
+whether the risk is acceptable or not, and then note it down on the risk register.
+And then we have a... Have you calculated the risk? Meaning, have you decided 
+on... On what basis have you validated if the risk is low, medium and high? Yes, so 
+for I will take Verimatrix as an example, the last company I worked for, I have used 
+the IOS. First of all, how do you understand if it is a risk? What is the data being 
+present in that particular process? For the identity and access management risk, it 
+was the data was sensitive.
+So, that marks as a high risk by default. It is a private data of customer, sensitive 
+data of customer. This is a voice memo, it has been edited to include proper 
+punctuation, it has been edited Okay. Okay. So now think about it from a technical 
+perspective. Okay. Think about it from a technical perspective. You said correctly 
+impact and likelihood. When you're looking from a technical perspective into an 
+impact, for sure from an enterprise perspective you're right, financial impact, 
+operational impact, customer impact, all these aspects are relevant.
+Now from a technical perspective, if we look in an impact, what could be factors 
+for impact? Technical. Could you give me an example? I'm sorry to ask this. Could 
+you give me an example? Yeah, well, if you're looking from an enterprise risk 
+framework, you're right, right? We are talking about financial or whatever. From a 
+technical perspective, security is looking, okay.
+Like regulations? Who can attack me? From where can they attack me? Is it an 
+insider or outside? Do I have any protection around this? Are my controls relevant 
+enough? Yeah, so what I want to understand is, have you worked in that way 
+already? Are you able to think more in the technical term? Okay, thank you for 
+explaining this. From what you're saying, I immediately mapped it to the threat 
+modeling for a product where there are multiple frameworks like Stripe, Pasta.
+So whatever you mentioned, it falls under, kind of falls under Stripe. Who can 
+attack me? How will they attack me? And how do I protect it? I have not worked on 
+a product as such, but as I said for Identity Access Management, I did do the 
+same. As in, who will attack me?
+Let's say if a S3 bucket is open or if in the GitHub repository if there is a credential 
+which is exposed. Who will have access to it? How do we control it? Those kind of 
+controls, I could think about it.
+Gif t a V odaf one
+12
+Maybe a more simpler question. Where do you think we need to have a web 
+application firewall? For which scenarios do we need to have a web application 
+firewall?
+For which scenarios we need to have a web application firewall? Why would you 
+say web application firewall manager? To protect a web application from the 
+different kinds of attacks like SQL injection, cross-site scripting. That's the reason 
+why I would have a web application firewall.
+As part of mandatory for Web Application Firewall? Managing Web Applications? 
+No, if you have APIs, API communications, would you also say Web Application 
+Firewall is mandatory? I'm really sorry, I can't understand the last three words you 
+said. API flows. Do you understand API flows? Yes. So, would you consider for API 
+flows also a web application firewall as mandatory?
+Okay, I'm sorry I'm not sure about this but for web application API security is very 
+important in rate limiting and Yeah. So I don't know if WAF would be applicable for 
+API, but API security is important, as I said. Okay, good.
+Let's move on with some softbill questions. Which strength do you think you have 
+and would you bring to the team? I believe my biggest strength is communicating 
+technical terms into non-technical terms to non-technical teams. So, to make 
+them understand the risk, the process and why we need to...
+create a process for a gap or what is the consequence of the risk. So I believe 
+that's my strength, communicating and negotiating.
+If you're facing any challenging situation, maybe a challenging application owner, 
+or you have a challenging communication or conversation, how would you try to 
+overcome this?
+It depends on the type of challenge. Probably you can give me one challenge and 
+we can try to see how it goes. Pick up a challenge for yourself. I would say there 
+are two kinds of companies I work. One is a servicing company and another one is 
+like working in a product company. So I would take the servicing company where I 
+work as an auditor.
+I audit a company. They have all the processes in place. But they don't have it 
+documented as a policy or process. So when I'm auditing, I need to... This is the 
+Gif t a V odaf one
+13
+situation and I, as an auditor, have to highlight a deficiency or a finding saying that 
+there is no policy in place.
+But the client is defending or trying to explain to me that everything is working as 
+smoothly as possible. They have all the best practices. The company has been 
+resilient so far. Nothing has happened. So this is a situation. But I need to tell them 
+this is a risk.
+So I explain them why it is a risk. Because it's going to impact them if I mark as a 
+finding to their customers and everything. So I explain them, even though they 
+have everything in place, if they don't have a policy, they cannot make their 
+employees liable or whoever is going to go against the policy or the best practice.
+They cannot make them liable, which is the most important thing when it comes to 
+security. The next step is like legal and if there is nobody liable, it's going to be a 
+problem for the company. I explain this to them and then still they say like no, we 
+cannot like, we don't understand, you're doing everything right. Why is this a 
+problem? So I explain them again the risk and the impact of this to their customers 
+as well.
+So finally, I'm able to make them understand the reason of this gap and the reason 
+of the risk and the consequence. They create a process based on this and I had to 
+mark it as a finding, so yes, so this is the result. The result is not only highlighting 
+it as a finding but also making them understand why the security practice is 
+important of creating a policy.
+Maybe if I can just dip dive a little bit more on that one. How did you convince 
+them on the risk part of it? Because previously I was asked a question on the risk 
+impact, right? That how do you calculate impact? I would like to understand here 
+that how did you explain them about risk?
+Maybe more on the impact side of it. So, if the policy is not there, if let's say there 
+is an identity access management in place, but there is no policy and somehow 
+they miss to revoke an employee's... Even after he leaves the company and the 
+access is exploited, some major data breach happens because of that.
+They know from which ID this has happened, but can they really do anything 
+about it? They cannot make the person liable. End of the day, everything goes to 
+policy. The legal team is going to ask, where is the policy? The legal team is going 
+to ask, and they don't have a proof to show...
+Gif t a V odaf one
+14
+This is our policy and this person violated it. If there is no paperwork, they can't 
+prove it. And that's going to cost the company, right? This is a hypothetical 
+scenario which you are talking about or you are just talking a specific case what 
+you just explained to your stakeholders about risk convincing what you just 
+mentioned earlier? This is a hypothetical scenario but the policy not being in 
+place, that is a real scenario.
+That has happened for multiple processes. Okay, and if policy is not there, what is 
+the impact for that? You are summarizing your answer in that? If policy is not 
+there, first of all, the company employees will not know because they won't know 
+what is to be followed. First thing is that. Secondly, if something goes wrong, they 
+cannot make the person or the employee or whoever is responsible for that liable, 
+take responsibility for that.
+Take responsibility for their action.
+Okay. No, just go on, go on. It's okay. There's nothing wrong. I just want to 
+understand your understanding on impact and risk. Yeah, and so later the impact 
+is like, that is something different. Like, data breach happens and the company is 
+going to have a reputational damage and financial damage as well.
+So that is the impact of this risk.
+Iftar. Agile way of working. Have you ever worked in an agile way of working? 
+Agile way of working? No, I have not worked in an agile way of working. Do you 
+understand the concept about the HR? Yes, I do understand the concept. What 
+you think is different when you're working in an agile way, especially in security, in 
+comparison to a waterfall approach?
+Challenging question, I know. So you are asking me what is the difference or how, 
+what is going to be the difference between Waterfall and Agile if I'm working... 
+What can be the difference, yeah? What can be the difference? I don't want to 
+have the whole concept around it.
+If you understand the concept around Agile, then potentially you can give me 
+some examples what could be a difference that's coming to working in cyber.
+Okay, let's say we build a product solution and Agile in waterfall, one major thing 
+is like you cannot go back. You build a product and you cannot go back later. But 
+in Agile it's possible. It's possible to go to the previous phase and fix it if there is 
+an issue.
+Gif t a V odaf one
+15
+You can do it also on Waterfall, but it's much more expensive. In Agile you cannot 
+do it either. It's quite difficult to go really on the implementation phase when you 
+haven't started with the sprint. But it's a good concept. So, Agile focuses more on 
+its rapid, first of all, and waterfall is slow.
+Here we more focus on collaboration than paperwork in our drive and Waterfall is 
+a traditional approach and we work more on paperwork.
+Yeah, that's all I can say. I can say like it's faster than Waterfall and it's you can go 
+in Agile they meet every two weeks. I'm not sure the days but they make changes 
+rapidly but in Waterfall that's not possible.
+Good? Good? I do not have any questions. I don't know. Sarah, Diggy, do you have 
+any questions for Gipta?
+I have already spoken to Gita at length in a previous video. Where do you think I 
+stand? Do you think with my skills and expertise I would fit this role? How do you, 
+what do you think?
+Let me just take a moment. Before I answer this question, what do you think, 
+based on the interview so far, based on the questions you have answered, right, 
+and you got to know about the role in the beginning itself, right? So what is your 
+self-assessment on that?
+And then maybe let Amzal answer that question. Okay, so based on my 
+experience, I know that you need to have the intent and you need to have an 
+understanding of security and risk. And yes, some work experience. I feel that I 
+can... You mean based on the interview or if I join, how I can do? No, based on the 
+interview. Based on the interview, I think I could fit this role.
+Because I have an understanding of security, risk, I have the knowledge on it. 
+Probably I am not a pro or an expert in network security or application security. I 
+am not an implementer. But I do have an understanding, overall understanding of 
+business and security.
+And I believe that should be enough. And also the intent to learn.
+Okay. Sorry, go on, Abhisar. Okay. Look, Gipta, I do not look like this, but I'm quite 
+German, yeah? And Germans are always honest, yeah? Okay. So for me, you do 
+have gaps, definitely. Don't get me wrong, right? So, from a design perspective, 
+also from a control perspective, you have an understanding about certain things, 
+but your understanding is always...
+Gif t a V odaf one
+16
+From an audit perspective and high level, that is working, but people coming with 
+very clear, okay, let's do, what should I do? In which way should I do this? Coming 
+with such questions most of the time. Nevertheless, so... You have definitely in a 
+lot of areas gaps. Cloud, definitely you need to understand much more around it. 
+It's not about network security or whatever. It's about understanding the concept, 
+how to deploy certain things in cloud, how they are working, what are security 
+risks of cloud in principle, and especially when you're managing certain things 
+around them.
+Also, in server communications, different aspects, from my feeling here, there are 
+definitely gaps. You need to learn. I see a willing of learning in your side, don't get 
+me wrong. I see that, definitely. Also, yeah, a lot of learning we need to run as well 
+from that perspective.
+From a risk perspective, you have a good understanding, but you never get 
+challenged to factor it. It has been edited to include proper punctuation. Because 
+these are the factors. These are the challenges that you have, right? Also like the 
+earth, right? And there are methods to do this. And methods which you can learn. 
+It's not put in stone. Also from a risk management, you have a good 
+understanding, you have a foundation around it, definitely.
+Don't get me wrong. The things that you have done and the risks you have 
+highlighted and everything what you have said from a risk perspective was 
+correct. These are different challenges in comparison to ours. That's why I lied in 
+the beginning, that you said you would like to have more hands-on and more 
+deeper understanding. Within the interview, honestly, I realized and understood 
+why you're saying this, because it's a totally different dimension in comparison to 
+that one.
+And I like that you have good, so if you have done SOC 2, you have a good 
+foundation. Don't get me wrong. I'm not the person who is saying someone needs 
+to have a CISSP certification to have a good foundation. I'm more the person who 
+is saying, okay, someone needs to...
+have lit certain controls in that, and SOP2 gives you all the controls, SOP2 has all 
+the controls. If you work on an ISO certification, you have to work on all the 
+controls. Not from an application perspective, from the overall perspective, but 
+even the overall perspective gives you a concept in hand.
+Gif t a V odaf one
+17
+So that means you have a model where you can work and use it to structure it. 
+That's my honest opinion. I understand. Thank you for the feedback. Any other 
+questions besides that? Yes, so let's say I get shortlisted and if I join the team... 
+What would be the security challenges which Vodafone is facing and I would be 
+adding value? What are the current security challenges on Vodafone and how 
+would I be able to add value to it?
+in solving them. So, I don't see you as Zeno. I definitely see you more as a junior, 
+to be honest with you, Yuka. What are the security challenges? We have so many 
+challenges!
+So I would not put you directly into cloud, to be clear. I would not put you in there. 
+Maybe one of the areas I would like to put you in, because it's quite new and it's 
+very challenging, but requires a lot of... Harmonization and collaboration would be 
+AI, Artificial Intelligence. Artificial Intelligence is now a quite new topic. We need to 
+provide or set up a new process. We need to work with security architecture, 
+security by design, privacy. On a model which is working, there is no process in 
+place.
+We have now an... It's a light framework, which is built up between architecture 
+and privacy. That is not a model which, at the moment, is working really 
+sufficiently. And we need to think about... How in the future, in life, especially in 
+life, because this is our world, assessments can happen for such services, such 
+as using AI. Maybe that would be one topic. I would think about...
+And maybe useful also putting your expertise into that one. Because your 
+communication skills are really good, to be clear. You are very clear. It provides a 
+really nice atmosphere in that sense, and be focused. And one thing that is very 
+clear for me is, you're honest. If there's something you don't know, you just say 
+you don't know. That's really important. But you have to have confidence.
+In that sense, it's not lacking. From that perspective, I think that is needed. I also 
+would like to know this. Would you help in trainings, like would you help in 
+employer trainings? I got now assigned to do, I don't know, I think 12 hours AI 
+training.
+Although I don't like to do it anyway, but we have everything in around that one 
+and then Diggy can give you more from a voice perspective, but overall, what we 
+do have academy, everything. The important factor behind that is yourself. You 
+need to coordinate and organize yourselves to do these trainings.
+Gif t a V odaf one
+18
+You need to structure your timelines in the way that you're using these 
+opportunities. Everything is available from my perspective, it's just how you 
+leverage yourselves so that you can, from a work perspective as well from a 
+training perspective, provide the best value. Because the opportunities are there, 
+from that perspective it's there.
+Okay, great. And... Digi, you want to add something? No, I think you have covered 
+pretty much well. And as Abhosa mentioned, we have a lot of trainings available. 
+And we have also partnered with multiple vendors as well, professional vendors as 
+well, who have provided a very good online training as well.
+So, as long as training is concerned, definitely it is there. And there are lots of 
+trainings available. And... Okay. Thank you. Thank you for that. And one last 
+question. What is the company's long-term goal? And if I join an AI or in the 
+cybersecurity domain, which you had mentioned before, how would I be adding?
+Value to the long-term goal or what kind of contribution will I be doing to the long-
+term goal.
+Okay.
+What is the company's long-term goal? fit for the customer, customer first. These 
+are the company really long-term and high quality.
+customer loyalty that's that's that's the everything around customers and 
+empowering the customer to ensure he feeling comfortable with Vodafone is It has 
+been edited to include proper punctuation. It has been edited to include proper 
+punctuation. Consumers, which is our private customers as well as enterprise 
+customers. We have a lot of enterprise customers. Both are relevant More focused 
+at the moment on business side. So enterprise customers are definitely Our 
+relevant partners and when we say enterprise customers, we're not always 
+looking for enterprise customers
+We're talking about SMEs as well as bigger companies, all of them are relevant. 
+SMEs are even much more relevant than the huge enterprise companies. Yeah. 
+Out!
+Cyber goal, long term, short term, and every goal.
+environment and secure products and services to our customers. So they feel 
+always secure. Second cyber goal for us as well as the whole cyber organization 
+Gif t a V odaf one
+19
+reduce risks for Vodafone and customers. As much as possible and manage risk 
+in a very accurate and suitable way.
+Yeah.
+The contribution that we do is because we are responsible for products and 
+services mainly on the group end. We have... The responsibility to manage or to 
+secure products and services which are consumed by multiple markets, meaning 
+we are not talking about one market, we are not talking about one customer. It's 
+multi-customer environments, multi-market environments. You can assume these 
+are, in the majority of the cases, very relevant services.
+have a high impact with the waterfall world, have a have a footprint and our 
+contribution as a team is always ensuring The best But always under the view 
+Suitable and possible risk reduction. Or mitigations. Let's call it this way. This has 
+nothing to do with risk reduction. So, whenever we are coming back, I give you 
+one example.
+We are at the moment in conversation with Oracle on encryption and they have 
+provided us now ten different encryption models. For sure, the cost perspective 
+has a value in the calculation by the operational team. We, from security 
+perspective, can tell them which of them have a suitable way to do certain things, 
+which of them are fully compliant, which of them are totally out of compliance.
+But even if there are encryption models, maybe they are not fully compliant, but 
+from an overall perspective and business perspective, it's the most valuable one. 
+Because it's fitting, and there we need to find... to match it in a way that we have 
+less risk but less outcome.
+And until that is implemented, we need to think about what are potential quick bits. 
+What we can do in the meanwhile, because we cannot leave it unsecure, right? 
+Because that product needs to be developed by the vendor. So what can we do in 
+parallel? What can we do in the meanwhile? How we can reduce...
+to certain things and risks. That's the whole ambition.
+Yes, that's all. I'm good. Like, that's all the questions I have. Good. Okay. Thank 
+you. Thank you, Gifta. Our recruitment team will get back to you within a week's 
+Gif t a V odaf one
+20
+time. And then they will just let you know about the outcome of this interview then. 
+Definitely.
+I had a great time conversing with you all. And hope our paths cross very soon. 
+Thank you. Thank you. Bye. Bye. Bye.
+Gif t a V odaf one
+21
+
+
+
+===== SOURCE: CV - Gifta_Cybersecurity .pdf =====
+
+GIFTA EVANGELIN  
+   +91 9176210303| https://www.linkedin.com/in/evan01j | | jkgifta@gmail.com 
+SUMMARY 
+IT Security Consultant with 5+ years of experience in SOC 2, IT audits, Third party risk assessments & policy development. Skilled in 
+enabling business by understanding security requirements of different sectors such as Healthcare, Finance & Technology . Master’s in 
+Cybersecurity from France. Have a unique strength in combining governance expertise with hands-on cybersecurity practices to bridge 
+strategy and technical execution. 
+NOTABLE PROJECTS 
+Web Application Security Project 
+Performed penetration testing and vulnerability assessment of a web application using the CWE framework; identified security flaws 
+and proposed remediations aligned with OWASP guidelines. 
+AI Risk Assessment in Healthcare 
+Assessed a CNN-based AI system in healthcare using NIST AI RMF and EU AI Act to identify and mitigate technical and compliance risks 
+including model drift, explainability, and cloud misconfigurations. 
+EDUCATION 
+Master’s in Computer Security, France, EPITA        Feb’23 to Sep’24 
+Bachelor’s in Computer Science & Engineering, India, ALPHA COLLEGE OF ENGINEERING    Jul’06 to Mar’10 
+CERTIFICATIONS 
+CISSP, ISO 27001:2022 Lead Implementer 
+WORK EXPERIENCE 
+Compliance Specialist, Verimatrix, France          Mar’24 to Sep’24  
+• Led post-incident analysis for security events, identifying root causes, assessing risk impact, and implementing corrective and 
+preventive actions - reducing repeat incidents by 20% 
+• Facilitated collaboration between IT,  Engineering, Cloud Operations and Product teams, ensuring adherence to security best 
+practices and proactively addressing emerging business risks 
+• Performed privacy risk assessments for 5 applications, ensuring full compliance with GDPR regulations and minimizing potential 
+compliance risks 
+IT Security Manager, SIEMENS HEALTHCARE PRIVATE LIMITED, India      Oct’22toFeb’23 
+• Assessed vendor security questionnaires  for 15 applications by coordinating with the business, application, cybersecurity  & 
+non- technical teams to assess vendor security controls to ensure secure applications are integrated  
+• Assessed controls on cloud  security (Azure, AWS), change management, pentest reports, access management, cryptography, 
+security architecture, reviewed SOC 2 reports, vendor contracts, SLA’s, followed up with test results & remediation   
+Senior IT Compliance Specialist, FIDELIS (CLIENT: HPE), India       Aug’21toSep’22 
+• Analyzed vulnerability reports (Qualys) and Managed and coordinated end-to-end SOC 2 Type II audits, collaborating with 
+CPAs, external consultants, and internal stakeholders, achieving an  unqualified report with zero observations 
+• Acted as the primary liaison between third-party auditors and business teams; facilitated daily syncs, documented meeting 
+minutes, tracked deadlines, and followed up on deliverables  
+• Communicated test findings and compliance issues clearly to internal stakeholders across departments.  
+• Updated policies and procedures to create robust processes and further validated them through follow -up reviews with the 
+relevant stakeholders 
+Senior SOX analyst, TEKSYSTEMS(CLIENT: MICROFOCUS), India       Oct’19 to July’20 
+• Conducted ITGC control assessments across access management, patching, backup, and change management.  
+• Remediated various Test of Design / Test of Operative Effectiveness deficiencies by proposing appropriate remediation 
+action plans 
+Associate Consultant, KPMG, India          Dec’17 to July’18 
+• Drove ISO 27001 readiness by conducting gap assessments, drafting security policies  & aligning processes with Annex A controls 
+• Led SOC 2 Type 2 user entity audit independently, including vendor risk assessments and policy reviews.  
+Risk Analyst, MR. COOPER ,India          Sep’16 to Nov’17 
+• Analyzed operational risk controls using RSA Archer and supported mitigation planning for finance-related systems. 
+Technical Associate, Amazon,India          Sep’11 to Jun’15  
+TECHNICAL SKILLS:  
+Cybersecurity: Threat Modeling, Application Security , Penetration Testing & Vulnerability Assessment, Post-Incident Analysis,  
+Compliance & Governance: ISO 27001, SOC 2, GDPR, NIST CSF, AI RMF, NIS2, Risk Assessment, Third Party Risk Management 
+Tools: Nessus, Qualys, Burp Suite, Wireshark, Jira, Confluence, Kali Linux 
+Soft Skills: Project Management, Negotiation, Cross- Functional collaboration, Stakeholder Management 
+LANGUAGES KNOWN: English (C2), Tamil (C2), French TFI Certified (B2)
+
+
+
+===== SOURCE: Gifta_x_Vodafone_1.pdf =====
+
+Gifta x Vodafone interview
+Summary
+Interview Context
+This meeting was a technical interview for a cybersecurity role. The candidate 
+discussed their background in cybersecurity, answered technical questions 
+about various security domains, and demonstrated knowledge of security 
+practices and methodologies.
+Candidate Background
+Completed a master's degree in cybersecurity
+Recently finished CISSP certification (awaiting endorsement)
+Previous experience at KPMG and Siemens
+Stayed current with EU regulations CNIL and security updates CSAO
+Completed a recent project on AI security assessment
+Previously worked at Verimatrix collaborating with cloud security teams
+Technical Assessment Areas
+Risk Assessment Discussed approach to evaluating AI applications, 
+including identifying vulnerabilities, setting variables, and recommending 
+mitigations
+Data Protection Explained methods for verifying data security including:
+Encryption at rest and in transit
+Data anonymization for privacy
+Data Privacy Impact Assessment DPIA
+Data flow documentation
+Application Security Covered vulnerability assessment including:
+Cross-site scripting XSS and SQL injection
+Input validation
+JavaScript vulnerabilities
+Gif t a x V odaf one int er vie w
+1
+Hard-coded credentials
+Authentication issues
+Cloud Security Shared best practices including:
+Just-in-time access implementation in AWS
+Access management when employees leave or change roles
+Key management systems
+Compliance Discussed SOC 2 attestation readiness and report validation
+Interview Conclusion
+The interview concluded positively with the candidate asking about 
+potential projects and team structure
+Location was identified as Bangalore
+Interviewers indicated a potential follow-up interview
+Notes
+Transcript
+So, then I wanted to pursue my masters in cyber security because I realized I 
+need to understand the under the hood process of internet security.
+Great. Congratulations. Good that we have somebody who has cleared it. So 
+you also write further certification for it?
+Yes, I just finished it yesterday, so I'm applying for the endorsement. Okay. 
+Yeah. Okay. Okay. Great.
+Sorry, I wasn't able to hear you. You're going away now. Okay, sorry.
+Okay, so like, yeah, okay. So, like, you know, you did your CISSP, CISSP, right? 
+You did. For...
+So, I was constantly updating myself with new projects because since I was 
+working with KPMG and Siemens. So, I was updating myself with the EU 
+regulation which is something called CINIL, CNIL. So, I would read up on the 
+latest updates there and there is another page called CSAO where you would 
+get about the latest security updates. So, after finishing my Masters, I did a 
+project on AI because...
+Gif t a x V odaf one int er vie w
+2
+It has been edited to include proper punctuation, punctuation, punctuation, 
+punctuation, punctuation,
+. . . .
+We can simulate in Cisco's website, so I did that. So that's what I have done up 
+to the last three months. Previous to that, I did the AI project.
+So, as I said I assess the risk based on my variables which I set for the product. 
+So, what if there is a... . . . . . . So, these were the kind of risk I assessed and I 
+also gave suggestions saying how we can keep the pipeline like for example, 
+connecting this with the CICD pipeline like.
+The software needs to be, the development of the software, how it needs to be 
+security embedded. So privacy by design I incorporated all that. Okay. Fair 
+enough. I'm sure Chetan has a lot of questions on AI. Chetan, do you want to 
+go ahead? Yeah, just a few ones. Just a few ones. Go ahead. So like you 
+mentioned about...
+It has been edited to include proper punctuation. It has been edited to include 
+proper punctuation.
+It has been edited to include proper punctuation.
+Yeah, things like that. What else?
+Okay, so... See, you have done a risk assessment for application, right? 
+Application put a lot of effort creating that application, that AI envelope, all that 
+stuff, right? You came as a risk assessor, you said, okay, now there are so-so 
+risks. Five or six risks, right?
+This is the AI behavior.
+You have also given him mitigation actions. Tomorrow he comes back, he says 
+okay. After one year, he comes back and he says okay. We have implemented 
+all those mitigation actions that you have listed out.
+So, in organization how do we check is in ISO we have this plan to check at and 
+NIST also SS implement. So, let us say the training team says oh no that the 
+data set is like secure, now it is So, I would, I would audit it, I would audit the 
+application.
+So, I will check, basically audit, that is how I will do it. Okay. Or can you? Can 
+we do that? This is for bias, right? Yeah. That's for bias. Bias. Bias. Even for 
+elimination, can we include that from a limited?
+Gif t a x V odaf one int er vie w
+3
+I think we cannot. Then we are going back again. So my question was, for an 
+educational bias, he is saying that whatever mitigation actions we have told, we 
+have implemented those.
+It has been edited to include proper punctuation. That's where I'm coming 
+from.
+So, you are asking, so your question is basically, I know in my mind I am 
+thinking your question is first of all the question is does the vulnerability 
+assessment report, if it is clear do you think the mitigation is done, that is your 
+question for bias.
+My question is you have highlighted risks. It has been edited to include proper 
+punctuation.
+That's where I'm coming from. How will you... I would say, I would speak with 
+the process owner, understand how the risk is and then probably accept the 
+risk or... Okay, go ahead. Okay, agreed. Sara, can I go? Yes, yes. Okay, okay. 
+Okay, let's say you have also done a...
+It's a SaaS application. You are asking about data protection. It's a critical data 
+they have stored over there. They are saying that our data is secure.
+Okay, so for data protection, I would check what kind of data protection 
+controls are there for us, like encryption and...
+For privacy, you have to anonymize the data if there is personal data involved. 
+Are they doing that? Do they have a data privacy impact assessment done? 
+Basically, where is the data flow happening in an application? It clearly 
+mentions where is the server present, where is the flow happening, where is 
+this huge chart which misses out everything, do we have that and do they have 
+a data protection officer, so compliance team basically.
+That's what I would check. We can go more also. Let's say they don't have a 
+DPO, they don't have a DPIA, you need to validate everything.
+If you talk about data encryption, whatever you will ask him, the questions 
+about the data encryption, he will provide you evidences. But those questions 
+you will ask. It has been edited to include proper punctuation.
+This is a developer right or it is just a processor now? Just a technical person 
+over there. It can be developer, project manager, any people. Okay.
+Gif t a x V odaf one int er vie w
+4
+For data security, correct? So, I would ask... Just move your head. Your data is 
+secure at rest and then... So, I would ask him data if it is hoping that it is a 
+technical person who would understand this questions, then I would ask him 
+how is the data protected at rest and what kind of evidence would you provide 
+like.
+If it does not know what is the data address, I would explain, like for example, in 
+a laptop, it's BitLocker. So, in a hard drive, if it is in a hard drive or if it is in a 
+SharePoint, how is it stored? What kind of encryption is being enabled? That is 
+what I would ask him. And I would ask him to give me the evidence for that. If it 
+is in transit, again, what kind of evidence, what kind of encryption in transit is 
+happening?
+It has been edited to include proper punctuation, it has been edited to include 
+proper punctuation
+Let's say there is an application posted internally and it is having internet 
+access, right? Somebody from internet is also accessing it. . . . . There is 
+internet access because application owners or I would say developers are 
+using it.
+So, by application since they are accessing over internet.
+The basics would be like, what kind of, sorry, the application is it hard in, like 
+does it, as I mentioned before, is it vulnerable to cross-site scripting, SQL 
+injection, and . . .
+Is it basically accepting the query we are entering or is it having input validation 
+in place?
+For javascript, it is the same thing. Can someone just type some comment in 
+that and it becomes like a script which becomes... which becomes like a... they 
+say like for javascript you write a comment and if the server is storing that The 
+browser is rendering that. It might be a vulnerable image.
+Everything like password is the password being visible like oh sorry the codes 
+like if I check the source code are there any hard-coded credentials in that? 
+And are like those kind of good core practices are they being implemented?
+If I type a password, is it in clear text or is it invisible?
+authentication like for example, in the URL if I am going to type some random 
+number and
+. . .
+Gif t a x V odaf one int er vie w
+5
+It has been edited to include proper punctuation, it has been edited to include 
+proper punctuation,
+Just pick the top that come to your mind and just talk to us about it.
+So, for networks generally they say like allow ports which are not, firewall 
+should actually basically have this implicit deny and make sure that it filters 
+only good traffic and deny bad traffic and.
+It has been edited to include proper punctuation. It has been edited to include 
+proper punctuation. Secure ports should be open like FTP and other things. 
+Insecure ports should be closed. Services should be closed.
+I'm good, I'm good. What did you say? Oh, okay. Yes, yes, yes. Thank you.
+Ok, so this application, this is in what kind of assessment would this be, 
+because would this be like a TPRM application or a technical penetration 
+testing application?
+The first I would reach out to Chetan to understand about the application, what 
+is its purpose, what does it do, what does it collect and the basic configurations 
+like the TPRM means I would write on it.
+ISO controls like access management, access creation, deletion and all that. I 
+will try to understand from him because of course he is the application owner. 
+And from the penetration testing side, I have not worked on a penetration 
+testing in a organization, but I have done projects in the cybersecurity master's 
+course. So, I would understand the, understand the scope and what, where are 
+the.
+In 10 applications that were hosted in cloud, you found that in 10 applications 
+these are 23 controls which you have already set up.
+That should definitely get checked and are very important. Of course, I know 
+the best practices of cloud, but practically what I, what I will first discuss that, 
+okay. Yes. So, in Verimatrix in my last company, I was collaborating with the 
+cloud security team and the cloud ops team.
+. . .
+. . . So, it has been edited to include proper punctuation, proper punctuation, 
+proper punctuation, proper
+Gif t a x V odaf one int er vie w
+6
+So, we can, I came up with this thing called just in time access which is there in 
+AWS. So, that helped which gives a liability for both the manager as well as the 
+team members. This is one best practice I suggested. Apart from this, in 
+cloud...
+Access management, deletion and basically access management is a problem 
+in many companies. Even with other compliances like SOC compliance and 
+SOX compliance. So, keeping a track of if an employee leaves the company or 
+changes a role, how that is managed. So, that is one thing. So, I worked mainly 
+on this. But other than that, I have known about...
+It has been edited to include proper punctuation.
+Okay, so key management, yeah, so key management systems, they have to 
+be, they have to ensure that.
+. . .
+So, that is what I was trying to say that you have to understand the process first 
+and then see if there is a gap in the process or if there is a, it does not have to 
+really So, if there is a security gap, for example, as I said for access 
+management if there is
+I will just stop you quickly there. So when you are talking about access removal 
+in a SAS environment, so do you think the access removal part...
+Oh, it's definitely Vodafone's response. Okay, but I didn't ask about data 
+security, I asked about user access management, right? Yes. So access 
+management, user access management... Who will be implementing that?
+I, I, in my opinion it should be more formal. Okay, okay, okay, okay. But then, 
+again, I am talking about implementation, not about the accountability, who is 
+responsible.
+So you are asking who is accountable for the access management? Look, 
+accountable part I guess you have answered, right?
+Will it be Vodafone who is doing it or will it be the cloud service provider?
+In a fast environment.
+So let's say that I am an employee in your company and you have provided
+Your operations team have given me access in AWS. Definitely, I believe that 
+AWS person should not have access to my account. They can probably help 
+with the configurations, but they cannot have access to my specific account. 
+Gif t a x V odaf one int er vie w
+7
+So, according to me, all phone should have the access. But if I am wrong, 
+please correct me so that I can learn from this thing.
+Who will be responsible?
+CSP, Cloud Service Provider. Only the application and the platform is... Oh my 
+god, I'm confusing. Don't get nervous. You are absolutely going correct. You 
+are not going wrong.
+In PASS, the application and the platform is us and the remaining rest of the 
+portion is provided by them. So in this case, who will be responsible for 
+removing the application?
+Responsible and accountable. Okay, okay.
+You can ask the board. The Vodafone is what I feel. That is correct. But who is 
+responsible for removing it?
+From what you are saying, I realize now the answer is AWS is responsible. But I 
+still can't understand how can they have access to all of this.
+Say for example, I give you again assessment for xyz.com, right? That's my 
+application.
+I would see if there are any exceptions, like if the auditor has pointed out any 
+exceptions. And what kind of exception is it? Is it something, will it affect the 
+whole phone or the application? So do you directly jump into the findings or 
+before even... My point is how do you validate?
+When you get a report, any report that you get, any security report that you get, 
+how do you validate whether it's a correct report or not, whether it's a valid 
+report or not? So, let me tell you what I did. So, I basically readied the company 
+for a SOC 2 at the station. So, I do understand all the controls and how it works 
+and everything. I can do it by myself. So, now I want to understand when you.
+Yes. Wherein you can actually go through all the controls that were and 
+everything that was there. So whether, okay I will not.
+So, that is for different thing SOP 2, type 2 is for the effectiveness of the audit 
+period So, I would check for me for my application what is the thing related to 
+punctuation.
+Let's say my, let's say Odafone's control,
+So, I would particularly check on those controls and yeah.
+General checks, okay. I would see if the independent auditors report, what has 
+he written about the company, what is the system going on.
+Gif t a x V odaf one int er vie w
+8
+So, this is a voice memo, it has been edited to include proper punctuation, it 
+has been And finally comes the controls and finally...
+You can see the exceptions in the controls, if it is a qualified report, unqualified 
+report. Qualified is like it has some exceptions, unqualified is like it is a clean 
+report. So, I would see all that and if it has a signature from the auditor. So, 
+please I would see to see if it is a valid report or not, if it is a genuine report, so
+Do you think the scope is also important? Yes, the system description. Are they 
+mentioned or the system description present in the software report?
+This letter is something which the auditor gives for the temporary period 
+saying, hey like we are in the process of giving you the next report, but 
+meanwhile have this one. Have you heard of the concept of defense in death? 
+Yes. Can you explain what that is please?
+So, it is basically layering security in such a way that it is protected holistically 
+everywhere. Let's say recent, yeah. So can I, sorry, just in view of time, if you 
+don't mind, I'll just take this and...
+. . . . . So, we need to have that and then comes the firewall, IPS and IDS and 
+then let us say for network we can use VPN for remote connection. So, what 
+can we do?
+In the opening of the context, we have it. For host, let's have the endpoint 
+security in place.
+For the SOP 2 readiness assessment, as I said, I want to review the LLD.
+...design of the networking team.
+. So, basically I am not a network expert. So, I asked him can you show me how 
+this is being done. So, they were using a UTM unified thread
+Okay. Risk in the sense, just what you want and what I understand about this. 
+Yes. It can be a little example also. So, a risk is something when a vulnerability 
+is exploited by a threat. Then it becomes a risk. Let's say my...
+Let's say my application, xyz.com application has a SQL injection vulnerability, 
+like I am able to... . . . . . .
+So, the data which the web application stores, what kind of data does it store? 
+If it is going to store insensitive data or public data, then it is not a risk, it is a 
+low risk. But if it is going to save some, it is having some secure data like credit 
+card numbers or customer data, personal data, then it becomes a high risk.
+Gif t a x V odaf one int er vie w
+9
+And what kind of impact does the organization have? It has been edited to 
+include proper punctuation. It has been edited to include proper punctuation.
+So, for this we have the risk matrix in ISO, so that we can figure out the risk.
+Yes. Yeah? Yes. Okay.
+Okay, okay, okay. And because we have a hybrid profile, so you will need...
+Yes, she said it's Bangalore, so I said okay. Yes, yes, Bangalore, if no one is 
+fighting for us.
+Thank you for answering all the questions and being very open. I did not feel 
+very nervous in the interview. Thank you.
+What kind of projects will I be handling? Will I be having a team?
+It can be a cloud product, anything.
+One last question for my boyfriend, Benford.
+Thank you so much. I think that is it. Let's work on that and perhaps hopefully 
+we will see you for the next one.
+Thank you so much, Sarah, for your patience and time. No, thank you so much, 
+Gita. You take care. Have a good evening. You too. Bye.
+Gif t a x V odaf one int er vie w
+10

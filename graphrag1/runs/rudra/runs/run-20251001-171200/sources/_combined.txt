@@ -1,0 +1,59 @@
+===== SOURCE: Rudra Naik CV.pdf =====
+
+RUDRA NAIK 
++91-91212-93189 | www.linkedin.com/in/rudranaik/ | orudranaik@gmail.com 
+RELEVANT WORK EXPERIENCE 
+SWYM TECHNOLOGIES (An intent collection platform for Shopify stores)         Remote, India 
+Product Manager, Wishlist Plus (Contributing to >80% of firm’s revenue)                               Sep’24 - ongoing 
+▪ Cut 3-day churn 35%→20% by surfacing features pre-plan selection + adding a trial-assist callout for non-admin installers 
+▪ 3X-ed upgrades in 4 months by launching SmartSave + reinforcing value through in-admin value dashboards + targeted emails 
+▪ Reduced tickets/100 installs by 7% & 90th %tile TTR by 9% via ticket-analysis-led self serve improvements + fixes + CX tooling 
+▪ Grew ARR +9% to $5.5M in the lean season; on track to add +$0.85M in peak - fastest growth in 4 years 
+▪ Built AI tools: dev translation bots, real-time personalized expo pitch decks, and synthetic personas for mockup feedback 
+ 
+PHARMARACK (a SaaS, e-commerce & analytics startup digitizing the pharma healthcare network)          Pune, India 
+Head, Centre of Excellence (Strategy, GTM and Operations), Customer Growth     Feb’23 - Feb’24 
+▪ Integrated & optimized operations for an acquired sales org, program managed product, sales force & process integrations 
+▪ Increased target customer base by 33% & sales potential by 60% by leveraging the combined customer base & creating a cross-
+selling strategy using the product portfolio of the merged organization; created a GTM plan to operationalize the strategy 
+▪ Led pilot programs and identified key CRM and Sales Enablement (SE) tool requirements, uncovering 8 core functionalities, 2 
+critical sales skill gaps, 2 cross-selling challenges, and 1 significant market risk. 
+▪ Product-managed the development of CRM and SE tools using agile methods, aligning with the GTM strategy and insights from pilot 
+programs; adoption of these tools revealed a potential to increase sales effort by at least 2x (1.5x was subsequently achieved) 
+▪ Grew customer facing time by 150% & no. of customers visited by 2x per salesman by restructuring the sales team, resource 
+allocation, KPIs, rewards, training & performance management for a 500-member field sales force 
+▪ Managed a team of 5 analysts and 6 training managers to lead the above achievements 
+ 
+UDAAN (India’s largest B2B e-commerce marketplace)                   Bangalore, India 
+Senior Manager, Business Excellence (Product, Strategy and Operations)                   Jun’21 - Jan’23 
+Product management: Capability Development for Organizational Transformation from B2B Marketplace to Single Seller Model 
+▪ Spearheaded design & implementation of three just-in-time procurement products enabling 100% retention of 3000+ vendors’ 
+marketplace selection within a single seller framework while preserving features like price discovery, promotions & vendor ads 
+▪ Program-managed the identification, development, and launch of over 90 critical capabilities across Vendor management, Pricing, 
+Promotions, Search & Discovery, Fulfilment, Credit & Returns to support the organizational transformation 
+▪ Led the go-to-market strategy for new capabilities, establishing key metrics, SOP for business & CX teams & escalation war rooms 
+to ensure smooth adoption of the new capabilities 
+Strategy & Operations: Selection Quality and Buyer Experience Improvement Program 
+▪ Conceptualized & secured executive sponsorship from 14 leaders cross functional for a program to improve selection quality 
+▪ Developed a comprehensive capability roadmap, oversaw the program’s development & launch across 11 business units 
+▪ Defined success metrics & created impact dashboards, regularly updated the leadership team on progress and outcomes 
+▪ Achieved 14% improvement in selection quality & 16% reduction in poor-quality related losses by influencing 4% of business 
+Cluster Sales and Market Development Manager                                  May’20 - May’21 
+▪ Doubled salesmen productivity & increased transacting buyer base by 50% by optimizing team allocation & incentive restructuring 
+▪ Eliminated $0.5mn monthly fraud by launching frauds discovery & control measures, retailer KYC 
+Category Manager, Refurbished Electronics                                 May’19 - Apr’20 
+▪ Outlined a strategy & GTM plan to hit $10mn monthly GMV, 15% net commissions & launch of 35% margin private brands 
+▪ Scaled the category GMV by 3x to a $2mn monthly run rate within one year 
+▪ Increased MAUs by 48% by increasing traffic 3x through campaigns; grew retention by 40% by returns flow simplifications 
+▪ Boosted monthly ABS by 30% by increasing selection, value added services, performance linked seller incentives & financing 
+▪ Monetized GMV at an overall 4.6% by implementing segment wise commissions, while meeting GMV targets 
+▪ Reduced losses from frauds by 85% and product returns by 66% by introducing Tamper Proofing IDs and redesigning the catalog 
+TI CYCLES OF INDIA (a subsidiary of the Murugappa group)                     Chennai, India 
+Product Manager, Roadeo and Montra bicycles (beginner’s performance bicycle brands)                  Jul’15 - Mar’18 
+▪ Oversaw the development & sourcing of 45 SKUs over a supply chain spanning 6 countries, recognized for timely project delivery 
+▪ Designed and commercialized two first-time in India products (Anti Slip Chain and Inverted Suspension for bicycles) 
+EDUCATION 
+INDIAN SCHOOL OF BUSINESS, Post Graduate Program (MBA) in Marketing     Apr’18 - Apr’19 
+INDIAN INSTITUTE OF TECHNOLOGY, MADRAS, Dual Degree in Engineering Design    Aug’09 - Apr’14 
+ADDITIONAL INFORMATION 
+▪ Skills: Product & Program Management, PLG & GTM, SQL, Python, learning to build RAG tools & AI Agents
